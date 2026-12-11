@@ -1,0 +1,146 @@
+PRIVACY STATEMENT 2511
+Version 2.0 — adopted on 11 December 2026
+
+This is an English translation of the Dutch privacy statement. If there is any difference, the Dutch version prevails.
+
+1. Who is responsible for your data?
+
+2511 is the trade name of Souheil Bahhady, sole proprietorship, Chamber of Commerce (KvK 99524333), located at Lage Zand 272, 2511 GS The Hague, the Netherlands. 2511 is the controller for the processing described in this statement.
+
+Contact details:
+- General: question@2511.nl
+- Privacy and access requests: gdpr@2511.nl
+- Telephone: +31 6 83921657
+- Website: https://2511.nl
+
+2511 has not appointed a Data Protection Officer (DPO). For privacy questions, contact gdpr@2511.nl.
+
+2. Which personal data do we process, for what purpose and on what legal basis?
+
+We process only the data needed for our services. For each purpose, this statement sets out which data we use, the legal basis, who we share it with and how long we keep it.
+
+2.1 Performance of the agreement (art. 6(1)(b) GDPR)
+
+Data: first and last name, address, telephone number, email address, bank account number, data needed for the assignment (including files, emails and settings on your device to the extent necessary for the assignment) and communication by email or WhatsApp.
+
+Purpose: making an appointment, performing the service, sending invoices and informing you about the assignment.
+
+Retention: 2 years after the last contact; invoices 7 years (see 2.2).
+
+Recipients: hosting provider, email provider, WhatsApp/Meta (if you contact us via WhatsApp), accountant and bank.
+
+2.2 Bookkeeping and invoicing (art. 6(1)(c) GDPR and art. 52 Dutch Tax Administration Act)
+
+Data: name, address, invoice and payment details.
+
+Purpose: complying with the statutory bookkeeping obligation.
+
+Retention: 7 years.
+
+Recipients: accountant and bank.
+
+2.3 Website, security and abuse prevention (art. 6(1)(f) GDPR)
+
+Data: IP address, browser data, time and requested page (server logs).
+
+Purpose: operating the website, securing the website and detecting abuse.
+
+Retention: 30 days.
+
+Recipients: hosting provider.
+
+2.4 Collection (art. 6(1)(f) GDPR)
+
+Data: name, address, invoice and payment details and correspondence about the unpaid invoice.
+
+Purpose: collecting unpaid invoices.
+
+Retention: until the collection is closed; then 7 years for bookkeeping.
+
+Recipients: collection agency (FNV Zelfstandigen).
+
+2.5 Newsletter and marketing (art. 6(1)(a) GDPR)
+
+Data: email address and name (if you provide it).
+
+Purpose: sending the newsletter and information about our services.
+
+Retention: until you unsubscribe.
+
+Recipients: email provider.
+
+You can unsubscribe at any time via the link in the newsletter or via gdpr@2511.nl.
+
+2.6 Contact via WhatsApp or Instagram (art. 6(1)(b) or (f) GDPR)
+
+Data: telephone number, name, profile data, messages and any files you send.
+
+Purpose: answering your question and performing the assignment.
+
+Retention: 2 years after the last contact.
+
+Recipients: Meta (WhatsApp and Instagram). Meta also processes data outside the EEA; see section 4.
+
+3. Special categories of personal data
+
+We do not intentionally process special categories of personal data, such as data about health, religion, ethnicity or criminal records. During a repair or installation, files on your device may contain such data. We look only at what is necessary for the assignment, do not make copies unless necessary and delete temporary copies after completion. If you ask us to work with special categories, we do so only with a valid legal basis and appropriate security.
+
+4. Sharing with third parties and transfers outside the EEA
+
+We share data only with the parties needed for our services: hosting provider, email provider, WhatsApp/Meta, Instagram/Meta, accountant, bank, collection agency, IT supplier and insurer. We conclude data processing agreements with processors where required (art. 28 GDPR).
+
+We choose providers within the EEA where possible. If a provider is located outside the EEA, we ensure an appropriate transfer basis, such as the European Commission's standard contractual clauses and/or the EU-US Data Privacy Framework. WhatsApp and Instagram are Meta services; data may be processed outside the EEA. You can ask for more information about transfers via gdpr@2511.nl.
+
+5. How long do we keep your data?
+
+- Customer contact and assignment data: 2 years after the last contact.
+- Invoices and bookkeeping: 7 years (art. 52 Dutch Tax Administration Act).
+- Server logs: 30 days.
+- WhatsApp and email messages: 2 years after the last contact.
+- Files and temporary copies from your device: deleted after completion of the assignment, unless you ask us to keep them; backups of device data are deleted within 30 days.
+- Newsletter: until you unsubscribe.
+- Collection file: until the collection is closed, then 7 years for bookkeeping.
+
+If a statutory retention period is longer, we comply with it.
+
+6. Cookies and similar technologies
+
+We do not place cookies on 2511.nl. The web server keeps logs (IP address, time and requested page) for security and visitor statistics; we keep these for 30 days. If you click a WhatsApp or Instagram link, you leave our website and Meta's privacy rules apply. We have no control over the cookies Meta places.
+
+7. Your rights
+
+You have the right to:
+- access your data;
+- rectification or erasure of your data;
+- restriction of processing;
+- data portability;
+- object to processing, including objecting to direct marketing;
+- withdraw your consent (this does not affect processing before the withdrawal).
+
+You can send a request to gdpr@2511.nl. We may ask you to verify your identity. If necessary, we ask for a copy of your identity document with your photo, MRZ (machine readable zone), passport number and citizen service number (BSN) blacked out. We respond within one month; if the request is complex, we may extend the period by two months and will inform you in time (art. 12(3) GDPR).
+
+You also have the right to lodge a complaint with the Dutch Data Protection Authority (Autoriteit Persoonsgegevens): https://autoriteitpersoonsgegevens.nl/een-tip-of-klacht-indienen-bij-de-ap.
+
+8. Are you required to provide data?
+
+To perform the agreement, we need your name, address, telephone number, email address and bank account number. Without these data, we cannot perform the assignment or invoice it. Data on your device is needed for the repair or installation; we look only at what is necessary. If you do not want to provide certain data, we may be unable to perform the assignment.
+
+9. Automated decision-making and profiling
+
+We do not make decisions based on automated processing that have significant effects for you. We do not use profiling for marketing or other purposes.
+
+10. Security
+
+We take appropriate technical and organisational measures to protect your data, including TLS/HTTPS, access restrictions, strong passwords and two-factor authentication where possible, regular updates, backups and confidentiality agreements. If a data breach must be reported, we report it to the Dutch Data Protection Authority and, where necessary, to you (arts. 33 and 34 GDPR).
+
+11. Changes
+
+We may change this privacy statement. The current version is available at 2511.nl. We will announce material changes on the website or by email. This version was adopted on 11 December 2026.
+
+12. Contact
+
+2511 (Souheil Bahhady)
+Lage Zand 272, 2511 GS The Hague
++31 6 83921657
+question@2511.nl
+Privacy: gdpr@2511.nl

@@ -1,0 +1,121 @@
+LEGAL UPDATE — 2511 — 11 DECEMBER 2026
+
+WHAT CHANGED
+
+1. 20260222_TnC.txt (Dutch terms) — rewritten to version 2.0.
+   - Added the full identity block: Souheil Bahhady h.o.d.n. 2511, KvK 99524333,
+     Lage Zand 272, 2511 GS Den Haag, question@2511.nl, +31 6 83921657.
+   - Added consumer/business definitions and a clause that mandatory consumer
+     law and the black/grey lists (arts. 6:236/6:237 BW) prevail.
+   - Added the 14-day withdrawal right for distance and off-premises contracts
+     (off-premises only at € 50 or more), the model form, the early-start
+     consent under art. 6:230v lid 8 BW, proportional payment under art.
+     6:230s lid 4 BW, and the no-payment rule under art. 6:230s lid 5 BW.
+   - Added the art. 6:230p exceptions (urgent repair; fully performed service).
+   - Added the art. 6:230oa withdrawal-function clause, with the honest note
+     that 2511 currently concludes via email/WhatsApp and will build the
+     function if it starts online ordering.
+   - Added the art. 6:230v lid 7 confirmation on a durable medium.
+   - Replaced the old invoice-amount liability cap with a cap of the invoice
+     amount, minimum € 500 and maximum € 5,000 per event for consumers, plus
+     carve-outs for intent/gross negligence, death/personal injury and
+     mandatory law. Business clients: invoice amount.
+   - Replaced the blanket data-loss exclusion with a care obligation and the
+     Article 7 liability regime.
+   - Replaced the 7-day complaint period with 30 days, without affecting
+     statutory rights; the rework guarantee is now 30 days and expressly
+     additional to statutory rights.
+   - Replaced "van rechtswege in verzuim" with a 14-day payment term, one free
+     14-day reminder, then default, statutory interest and BIK collection costs.
+   - Added the KOR wording: art. 25a Wet OB 1968, no VAT, total prices, the
+     exemption on the invoice, and 21% VAT if the KOR stops applying.
+   - Added duration/termination, change, force majeure, severability, governing
+     law, ADR and version/date clauses.
+   - Added the model withdrawal form in Annex 1.
+   - Password clause now says 2511 does not store passwords.
+
+2. 20260215_PS.txt (Dutch privacy statement) — rewritten to version 2.0.
+   - Added the controller identity (Souheil Bahhady h.o.d.n. 2511, KvK
+     99524333), address, phone, general email and privacy email.
+   - Added a purpose-by-purpose table: data, purpose, legal basis, recipients,
+     retention. Covers contract (art. 6(1)(b)), legal obligation (art. 6(1)(c)),
+     legitimate interest (art. 6(1)(f)) and consent (art. 6(1)(a)).
+   - Added recipients: hosting, email, WhatsApp/Meta, Instagram/Meta,
+     accountant, bank, collection agency, IT supplier, insurer.
+   - Added transfers outside the EER and the safeguard (SCCs / EU-US DPF).
+   - Added retention for customer contact data, invoices, server logs,
+     WhatsApp/email, device data/back-ups, newsletter and collection files.
+   - Added the device-data paragraph for repair/installation work.
+   - Added the special-categories statement.
+   - Added the full rights list: access, rectification, erasure, restriction,
+     portability, objection (including direct marketing), withdrawal of consent.
+   - Changed "binnen vier weken" to one month, with the two-month extension.
+   - Added the obligation-to-provide paragraph and the consequences.
+   - Added automated decision-making/profiling, security/data breach, changes
+     and version/date.
+   - Replaced the old AP link with the current URL.
+
+3. index.html (website) — updated.
+   - Removed the old "VAT (BTW) excluded" and "article 25" text. Rates now say
+     all prices are total prices, the KOR applies (art. 25a Wet OB 1968), no
+     VAT is charged, and 21% VAT applies if the KOR stops.
+   - Added the full identity/address/phone/email/KvK line to the footer.
+   - Added links to Terms (NL/EN), Privacy (NL/EN) and Withdrawal form (NL/EN).
+   - Removed the stale "not yet live" comment block and the invalid CSS comment
+     markers inside the <style> block.
+
+4. New files.
+   - 20260222_TnC_EN.txt — English terms (Dutch version prevails).
+   - 20260215_PS_EN.txt — English privacy statement (Dutch version prevails).
+   - 20260222_Herroepingsformulier.txt — Dutch model withdrawal form.
+   - 20260222_WithdrawalForm_EN.txt — English model withdrawal form.
+   - 20260215_PS.txt.bak — backup of the old privacy statement.
+
+VERIFICATION RUN
+
+- Required-phrase sweep on all documents: no missing required clauses, no old
+  phrases such as "article 25", "VAT (BTW) excluded", "van rechtswege in
+  verzuim", "binnen vier weken", "7 dagen", "SAR:", "Lijst met
+  contactgegevens", "nimmer aansprakelijk" or the old invoice-amount cap.
+- Structure check: terms have Articles 1-10 plus Annex 1; privacy statement has
+  sections 1-12; HTML tags balanced (style/body/html/div).
+- Local browser test: index.html loads, all four tabs work, the Rates tab shows
+  the new KOR text, the footer shows the new identity and links, and the
+  Privacy and Withdrawal links open the local files.
+- Relative footer links tested locally; they resolve to the files in this
+  directory. Deploy the six files together at the site root.
+
+STILL TO CHECK BEFORE GOING LIVE
+
+1. Confirm the KOR status. The documents assume 2511 is in the KOR. If not,
+   replace the KOR paragraph with 21% VAT and show prices including VAT.
+2. Confirm the legal form. I assumed eenmanszaak. If it is a BV, VOF or other
+   form, change the identity block in both documents and the footer.
+3. Confirm the KvK number, address, phone, question@2511.nl and gdpr@2511.nl.
+4. Consider professional liability insurance. The new cap (€ 500 minimum,
+   € 5,000 maximum) is more defensible than the old invoice-amount cap, but a
+   consumer can still challenge it under art. 6:237 sub f BW.
+5. Set server-log retention to 30 days (the old 10 MB rotation is not a time
+   limit). Check AWStats retention too.
+6. Sign art. 28 processor agreements with the hosting and email providers.
+   Keep a processing register if required and a data-breach procedure.
+7. If you send a newsletter, use a consent sign-up and an unsubscribe link.
+   If you rely on the existing-customer exception, check art. 11.7
+   Telecommunicatiewet.
+8. If you ever collect third-party contact details (for example a customer's
+   contact list), add an art. 14 AVG notice. The current statement assumes you
+   collect data directly from the customer.
+9. If you start taking orders through the website, build a proper art. 6:230oa
+   withdrawal function with an immediate confirmation; a footer link to a .txt
+   form is not enough for that scenario.
+10. Deploy the updated files and test the live links. 2511.nl did not resolve
+    from this environment.
+11. Have a Dutch lawyer review the final texts. This is a compliance update,
+    not legal advice.
+
+NOTES
+
+- The English versions are translations; the Dutch versions prevail.
+- index.old is a stale under-construction page. Do not deploy it.
+- The old privacy statement is preserved as 20260215_PS.txt.bak; the old terms
+  are in your zip backup.

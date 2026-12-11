@@ -1,0 +1,144 @@
+PRIVACYVERKLARING 2511
+Versie 2.0 — vastgesteld op 11 december 2026
+
+1. Wie is verantwoordelijk voor je gegevens?
+
+2511 is de handelsnaam van Souheil Bahhady, eenmanszaak, KvK 99524333, gevestigd aan Lage Zand 272, 2511 GS Den Haag, Nederland. 2511 is de verwerkingsverantwoordelijke voor de verwerkingen die in deze verklaring staan.
+
+Contactgegevens:
+- Algemeen: question@2511.nl
+- Privacy en inzageverzoeken: gdpr@2511.nl
+- Telefoon: +31 6 83921657
+- Website: https://2511.nl
+
+2511 heeft geen functionaris voor gegevensbescherming (FG) aangesteld. Voor privacyvragen kun je terecht bij gdpr@2511.nl.
+
+2. Welke persoonsgegevens verwerken wij, voor welk doel en op welke grondslag?
+
+Wij verwerken alleen gegevens die nodig zijn voor onze dienstverlening. Per doel staat hieronder welke gegevens wij gebruiken, op welke grondslag, met wie wij ze delen en hoe lang wij ze bewaren.
+
+2.1 Uitvoering van de overeenkomst (art. 6 lid 1 sub b AVG)
+
+Gegevens: voor- en achternaam, adres, telefoonnummer, e-mailadres, bankrekeningnummer, gegevens die nodig zijn voor de opdracht (waaronder bestanden, e-mails en instellingen op je apparaat voor zover dat voor de opdracht nodig is) en de communicatie via e-mail of WhatsApp.
+
+Doel: een afspraak maken, de dienst uitvoeren, facturen sturen en je informeren over de opdracht.
+
+Bewaren: 2 jaar na het laatste contact; facturen 7 jaar (zie 2.2).
+
+Ontvangers: hostingprovider, e-mailprovider, WhatsApp/Meta (bij contact via WhatsApp), accountant en bank.
+
+2.2 Boekhouding en facturatie (art. 6 lid 1 sub c AVG en art. 52 AWR)
+
+Gegevens: naam, adres, factuur- en betalingsgegevens.
+
+Doel: voldoen aan de wettelijke boekhoudplicht.
+
+Bewaren: 7 jaar.
+
+Ontvangers: accountant en bank.
+
+2.3 Website, beveiliging en misbruikpreventie (art. 6 lid 1 sub f AVG)
+
+Gegevens: IP-adres, browsergegevens, tijdstip en aangevraagde pagina (serverlogs).
+
+Doel: de website laten werken, de website beveiligen en misbruik opsporen.
+
+Bewaren: 30 dagen.
+
+Ontvangers: hostingprovider.
+
+2.4 Incasso (art. 6 lid 1 sub f AVG)
+
+Gegevens: naam, adres, factuur- en betalingsgegevens en de correspondentie over de openstaande factuur.
+
+Doel: openstaande facturen innen.
+
+Bewaren: tot de incasso is afgerond; daarna 7 jaar voor de boekhouding.
+
+Ontvangers: incassobureau (FNV Zelfstandigen).
+
+2.5 Nieuwsbrief en marketing (art. 6 lid 1 sub a AVG)
+
+Gegevens: e-mailadres en naam (als je die opgeeft).
+
+Doel: de nieuwsbrief en informatie over onze diensten sturen.
+
+Bewaren: tot je je afmeldt.
+
+Ontvangers: e-mailprovider.
+
+Je kunt je altijd afmelden via de link in de nieuwsbrief of via gdpr@2511.nl.
+
+2.6 Contact via WhatsApp of Instagram (art. 6 lid 1 sub b of sub f AVG)
+
+Gegevens: telefoonnummer, naam, profielgegevens, berichten en eventuele bestanden die je stuurt.
+
+Doel: je vraag beantwoorden en de opdracht uitvoeren.
+
+Bewaren: 2 jaar na het laatste contact.
+
+Ontvangers: Meta (WhatsApp en Instagram). Meta verwerkt gegevens ook buiten de EER; zie hoofdstuk 4.
+
+3. Bijzondere persoonsgegevens
+
+Wij verwerken niet bewust bijzondere categorieën van persoonsgegevens, zoals gegevens over gezondheid, religie, etniciteit of strafrechtelijke gegevens. Tijdens een reparatie of installatie kunnen bestanden op je apparaat zulke gegevens bevatten. Wij bekijken alleen wat nodig is voor de opdracht, maken geen kopieën tenzij dat nodig is en verwijderen tijdelijke kopieën na afronding. Als je ons vraagt om met bijzondere gegevens te werken, doen wij dat alleen met een geldige grondslag en passende beveiliging.
+
+4. Delen met derden en doorgifte buiten de EER
+
+Wij delen gegevens alleen met partijen die nodig zijn voor de dienstverlening: hostingprovider, e-mailprovider, WhatsApp/Meta, Instagram/Meta, accountant, bank, incassobureau, IT-leverancier en verzekeraar. Met verwerkers sluiten wij waar nodig een verwerkersovereenkomst (art. 28 AVG).
+
+Wij kiezen waar mogelijk leveranciers binnen de EER. Als een leverancier buiten de EER is gevestigd, zorgen wij voor een passende grondslag voor de doorgifte, zoals de standaardcontractbepalingen van de Europese Commissie en/of het EU-VS Data Privacy Framework. WhatsApp en Instagram zijn diensten van Meta; daarbij kunnen gegevens buiten de EER worden verwerkt. Je kunt via gdpr@2511.nl om meer informatie over de doorgifte vragen.
+
+5. Hoe lang bewaren wij je gegevens?
+
+- Klantcontact en opdrachtgegevens: 2 jaar na het laatste contact.
+- Facturen en boekhouding: 7 jaar (art. 52 AWR).
+- Serverlogs: 30 dagen.
+- WhatsApp- en e-mailberichten: 2 jaar na het laatste contact.
+- Bestanden en tijdelijke kopieën van je apparaat: verwijderd na afronding van de opdracht, tenzij je vraagt ze te bewaren; back-ups van apparaatgegevens verwijderen wij binnen 30 dagen.
+- Nieuwsbrief: tot je je afmeldt.
+- Incassodossier: tot de incasso is afgerond, daarna 7 jaar voor de boekhouding.
+
+Als een wettelijke bewaartermijn langer is, houden wij ons daaraan.
+
+6. Cookies en vergelijkbare technieken
+
+Wij plaatsen geen cookies op 2511.nl. De webserver houdt wel logs bij (IP-adres, tijdstip en aangevraagde pagina) voor beveiliging en bezoekersstatistieken; die bewaren wij 30 dagen. Als je op een WhatsApp- of Instagram-link klikt, verlaat je onze website en gelden de privacyregels van Meta. Wij hebben geen invloed op de cookies die Meta plaatst.
+
+7. Jouw rechten
+
+Je hebt recht op:
+- inzage in je gegevens;
+- correctie of verwijdering van je gegevens;
+- beperking van de verwerking;
+- overdracht van je gegevens;
+- bezwaar tegen de verwerking, waaronder bezwaar tegen direct marketing;
+- intrekking van je toestemming (dit laat de verwerking vóór de intrekking onverlet).
+
+Je kunt een verzoek sturen naar gdpr@2511.nl. Wij kunnen je vragen om je identiteit te verifiëren. Als dat nodig is, vragen wij om een kopie van je identiteitsbewijs met je pasfoto, MRZ (machine readable zone), paspoortnummer en Burgerservicenummer (BSN) zwart gemaakt. Wij reageren binnen één maand; als het verzoek complex is, kunnen wij de termijn met twee maanden verlengen en laten wij dat op tijd weten (art. 12 lid 3 AVG).
+
+Je hebt ook het recht om een klacht in te dienen bij de Autoriteit Persoonsgegevens: https://autoriteitpersoonsgegevens.nl/een-tip-of-klacht-indienen-bij-de-ap.
+
+8. Ben je verplicht om gegevens te verstrekken?
+
+Voor het uitvoeren van de overeenkomst hebben wij je naam, adres, telefoonnummer, e-mailadres en bankrekeningnummer nodig. Zonder deze gegevens kunnen wij de opdracht niet uitvoeren of factureren. Gegevens op je apparaat zijn nodig voor de reparatie of installatie; wij bekijken alleen wat daarvoor nodig is. Als je bepaalde gegevens niet wilt verstrekken, kunnen wij de opdracht mogelijk niet uitvoeren.
+
+9. Geautomatiseerde besluitvorming en profilering
+
+Wij nemen geen besluiten op basis van geautomatiseerde verwerkingen die aanzienlijke gevolgen hebben voor jou. Wij gebruiken geen profilering voor marketing of andere doeleinden.
+
+10. Beveiliging
+
+Wij nemen passende technische en organisatorische maatregelen om je gegevens te beschermen, waaronder TLS/HTTPS, toegangsbeperking, sterke wachtwoorden en tweefactorauthenticatie waar mogelijk, regelmatige updates, back-ups en geheimhoudingsafspraken. Als er een datalek is dat gemeld moet worden, melden wij dat bij de Autoriteit Persoonsgegevens en, als dat nodig is, bij jou (art. 33 en 34 AVG).
+
+11. Wijzigingen
+
+Wij kunnen deze privacyverklaring wijzigen. De actuele versie staat op 2511.nl. Bij belangrijke wijzigingen laten wij dat op de website of per e-mail weten. Deze versie is vastgesteld op 11 december 2026.
+
+12. Contact
+
+2511 (Souheil Bahhady)
+Lage Zand 272, 2511 GS Den Haag
++31 6 83921657
+question@2511.nl
+Privacy: gdpr@2511.nl

@@ -1,0 +1,162 @@
+TERMS AND CONDITIONS 2511
+Version 2.0 — adopted on 11 December 2026
+
+This is an English translation of the Dutch terms and conditions. If there is any difference, the Dutch version prevails.
+
+Article 1. Definitions and applicability
+
+1.1 In these terms, "2511" means Souheil Bahhady, trading under the name 2511, sole proprietorship, Chamber of Commerce (KvK 99524333), located at Lage Zand 272, 2511 GS The Hague, the Netherlands, reachable at question@2511.nl and +31 6 83921657.
+
+1.2 "Client": the natural person or legal entity that concludes an agreement with 2511. A "consumer" is a natural person acting for purposes outside their trade or profession (art. 6:230g sub a Dutch Civil Code). A "business client" is a Client acting in the course of a trade or business.
+
+1.3 These terms apply to all offers, quotations and agreements under which 2511 provides services, including IT support, repair and installation of hardware, tape conversion, advice and other computer-related work.
+
+1.4 Deviations are valid only if 2511 and the Client expressly agree in writing or digitally (for example by email or WhatsApp).
+
+1.5 If the Client is a consumer, mandatory Dutch and EU consumer law prevails over these terms. Clauses that are unfair under arts. 6:236 or 6:237 of the Dutch Civil Code do not apply to the consumer.
+
+1.6 The Dutch version of these terms prevails. This English translation is for convenience only.
+
+Article 2. Offer and conclusion of the agreement
+
+2.1 All offers and quotations are without obligation and remain valid for the stated period, or otherwise for 30 days.
+
+2.2 The agreement is concluded when the Client accepts the offer, for example by email, WhatsApp or signature. 2511 confirms the assignment by email or WhatsApp. For a distance contract, 2511 sends the Client a confirmation on a durable medium within a reasonable time after the agreement is concluded, and in any event before the service is performed, containing the information not already provided, including these terms and the right of withdrawal (art. 6:230v lid 7 Dutch Civil Code).
+
+2.3 Before the Client is bound, 2511 provides the information required by law, including the main characteristics of the service, 2511's identity and contact details, the total price, payment and performance, the duration of the agreement and the right of withdrawal (art. 6:230m Dutch Civil Code).
+
+2.4 If the agreement is concluded at a distance or off-premises, the right of withdrawal in Article 3 applies.
+
+2.5 The agreement lasts until the work is completed, unless the parties agree otherwise. The Client may terminate the agreement at any time; 2511 will then charge only for work already performed and costs already incurred.
+
+Article 3. Right of withdrawal for consumers
+
+3.1 If the Client is a consumer and the agreement was concluded at a distance (for example via the website, email, telephone or WhatsApp), or if the agreement was concluded off-premises (for example at the Client's home) and has a total price of € 50 or more, the Client may withdraw from the agreement within 14 days after the day on which the agreement was concluded, without giving reasons. For a service agreement, the period starts on the day after the agreement is concluded (art. 6:230o lid 1 sub a Dutch Civil Code).
+
+3.2 The Client may withdraw by email or WhatsApp to 2511 (question@2511.nl or +31 6 83921657) or by using the model form in Annex 1. 2511 confirms receipt of the withdrawal without delay on a durable medium, for example by email, stating the content and the date and time of receipt.
+
+3.3 If the Client wants 2511 to start the service within the 14-day period, the Client must expressly request this and declare that the right of withdrawal ends once 2511 has fully performed the agreement (art. 6:230v lid 8 Dutch Civil Code). 2511 records this request and declaration. If the Client then withdraws, the Client pays a proportionate part of the price for the part already performed, provided 2511 informed the Client in advance about that proportionate part (art. 6:230s lid 4 Dutch Civil Code). If 2511 did not inform the Client or the Client did not expressly request the early start, the Client pays nothing for services performed during the period (art. 6:230s lid 5 Dutch Civil Code).
+
+3.4 The right of withdrawal does not apply to:
+
+a. an agreement under which the Client specifically asked 2511 to visit for urgent repair or maintenance; this applies only to the necessary work and not to additional services the Client did not request or to goods other than those needed for the repair or maintenance (art. 6:230p sub b Dutch Civil Code);
+
+b. a service agreement that has been fully performed, if the Client expressly consented in advance to the start and declared that the right of withdrawal ends once 2511 has performed the agreement (art. 6:230p sub d Dutch Civil Code);
+
+c. the other exceptions in art. 6:230p Dutch Civil Code.
+
+3.5 If the agreement was concluded through an online interface (website or app), the Client may also exercise the right of withdrawal through the withdrawal function 2511 provides for that purpose (art. 6:230oa Dutch Civil Code). 2511 confirms receipt without delay on a durable medium, stating the content and the date and time of submission. At present 2511 concludes agreements by email and WhatsApp; if 2511 offers online ordering, 2511 will set up the statutory withdrawal function.
+
+3.6 If the Client received goods that are part of the service (for example tapes or a data carrier), the Client returns them within 14 days after withdrawal, unless 2511 offers to collect them. The Client bears the direct cost of return, unless 2511 did not inform the Client about those costs (art. 6:230s lid 2 Dutch Civil Code).
+
+3.7 2511 refunds everything the Client paid within 14 days after withdrawal, using the same payment method the Client used, unless the Client agrees to another method (art. 6:230r Dutch Civil Code).
+
+3.8 The model withdrawal form is in Annex 1.
+
+Article 4. Performance of the services
+
+4.1 2511 performs the work to the best of its knowledge and ability. This is a best-efforts obligation; 2511 does not guarantee that a specific problem can always be solved, for example if hardware must be replaced.
+
+4.2 If hardware turns out to be defective or must be replaced, 2511 advises the Client. The Client decides whether to buy a replacement product. 2511 may install that product at the Client's request.
+
+4.3 The Client provides all data and login codes needed for the assignment in time and makes the equipment freely accessible. If the Client does not, 2511 may be unable to perform the work or may postpone it; 2511 charges only for work already performed or costs already incurred.
+
+4.4 The Client makes a full and current backup of all data on the equipment before the work, unless that is not reasonably possible. If a backup is not possible, the Client discusses this with 2511 in advance. 2511 handles the data carefully; see Articles 6 and 7.
+
+Article 5. Rates and payment
+
+5.1 The rates are:
+
+- call-out fee: € 58 for the first hour;
+- thereafter: € 15 per started quarter-hour;
+- tape conversion: € 12 per hour.
+
+All prices are total prices. 2511 applies the Dutch small-business VAT exemption (KOR, art. 25a of the Dutch VAT Act 1968); no VAT is charged under that scheme, and 2511 states the exemption on the invoice. If the KOR no longer applies in a later year, 2511 will state prices including 21% VAT before the agreement is concluded.
+
+5.2 Additional costs, such as parking, materials or travel, are agreed with the Client in advance. 2511 does not charge additional costs without agreement.
+
+5.3 The Client pays after the work by bank transfer on the basis of the invoice. 2511 sends the invoice by email to the Client's email address.
+
+5.4 The Client pays within 14 days after the invoice date.
+
+5.5 If payment is not received within 14 days, 2511 sends one free payment reminder giving 14 days to pay. If the Client still does not pay, the Client is in default and 2511 may charge statutory interest and statutory collection costs under the Dutch Decree on compensation for extrajudicial collection costs (BIK). For business clients, statutory commercial interest and statutory collection costs apply.
+
+5.6 If the Client is a consumer, 2511 cannot demand payment for work not performed or for costs not agreed.
+
+Article 6. Backups, data and data loss
+
+6.1 The Client is responsible for a full and current backup of all data, files and programs on the equipment before 2511 starts, unless a backup is not reasonably possible. In that case the Client discusses this with 2511 in advance.
+
+6.2 2511 handles the data on the equipment carefully. If data is lost due to a fault of 2511, 2511's liability is limited under Article 7. 2511 is not liable for loss caused by a circumstance attributable to the Client, such as failing to make a backup when that was possible.
+
+6.3 2511 does not store passwords. If the Client shares a password, 2511 uses it only for the assignment and does not save it.
+
+Article 7. Liability
+
+7.1 2511 is liable for direct damage caused by an attributable failure to perform the agreement, subject to this Article and the law.
+
+7.2 2511's liability per assignment is limited to the invoice amount, with a minimum of € 500 and a maximum of € 5,000 per event for a consumer. For a business client, the invoice amount is the maximum.
+
+7.3 The limitation in 7.2 does not apply to damage caused by intent or gross negligence of 2511, to death or personal injury, or where mandatory law prohibits the limitation.
+
+7.4 2511 is not liable for indirect damage, including lost profits, lost revenue and consequential loss. For a consumer, this limitation does not apply where mandatory law prohibits it.
+
+7.5 2511 is not liable for defects in hardware or software the Client purchased itself, unless the damage results from a fault in 2511's installation or repair work.
+
+7.6 The Client reports damage within a reasonable time after discovering it. 2511 investigates the report and responds within 14 days. This period does not shorten the Client's statutory rights.
+
+Article 8. Complaints and guarantee
+
+8.1 Complaints about the work may be reported within 30 days after completion of the work or after discovery of the defect, by email to question@2511.nl or by WhatsApp. 2511 responds within 14 days. This period does not affect the Client's statutory rights.
+
+8.2 If a problem 2511 repaired recurs within 30 days and is demonstrably caused by a fault in the performance, 2511 repairs it free of charge. This is an extra service and does not affect the Client's statutory rights.
+
+8.3 2511 gives no product guarantee for products the Client purchased itself; the Client should contact the seller. 2511 remains liable for faults in its installation or repair work under Article 7.
+
+Article 9. Privacy and confidentiality
+
+9.1 2511 processes personal data in accordance with the General Data Protection Regulation (GDPR) and 2511's Privacy Statement. The Privacy Statement is available at 2511.nl and on request.
+
+9.2 2511 treats all personal data, files and emails seen during the work as confidential. 2511 does not store passwords. If the Client shares a password, 2511 uses it only for the assignment and does not save it.
+
+9.3 If 2511 processes personal data on behalf of a business client, the parties will conclude a data processing agreement under art. 28 GDPR on request.
+
+Article 10. Changes, force majeure and other provisions
+
+10.1 2511 may change these terms. Changes take effect 30 days after publication on 2511.nl. For a consumer agreement, changes do not apply retroactively; if a change is materially disadvantageous, the consumer may terminate the agreement.
+
+10.2 In case of force majeure (circumstances beyond 2511's control, such as illness, outages or natural events), 2511 is not liable for delay or non-performance. If the force majeure lasts longer than 30 days, either party may terminate the agreement; the Client pays for the part already performed.
+
+10.3 If a provision of these terms is void or voidable, the other provisions remain in force. The parties replace the void provision with a valid provision that achieves the same purpose as far as possible.
+
+10.4 Dutch law applies to these terms. For a consumer, mandatory consumer rules of the country where the consumer lives remain applicable. A consumer may always bring a dispute before the competent court in the consumer's place of residence.
+
+10.5 2511 is currently not affiliated with a dispute resolution committee. A consumer may submit a dispute to the competent court. If 2511 joins an ADR scheme in the future, 2511 will state this on the website.
+
+10.6 These terms were adopted on 11 December 2026. The current version is available at 2511.nl.
+
+Annex 1 — Model withdrawal form
+
+(Complete and return this form only if you wish to withdraw from the contract. This form is also available as a separate file: 20260222_WithdrawalForm_EN.txt.)
+
+To:
+2511
+Souheil Bahhady
+Lage Zand 272
+2511 GS Den Haag
+The Netherlands
+question@2511.nl
+
+I/We (*) hereby give notice that I/We (*) withdraw from my/our (*) contract for the sale of the following goods / for the supply of the following service (*):
+
+Ordered on (*)/received on (*): ...............................................
+
+Name of consumer(s): ...............................................
+
+Address of consumer(s): ...............................................
+
+Signature of consumer(s) (only if this form is notified on paper): ...............................................
+
+Date: ...............................................
+
+(*) Delete as appropriate.
