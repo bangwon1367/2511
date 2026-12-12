@@ -1,257 +1,35 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-	<title>
-		2511
-	</title>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2511</title>
 <style>
-* {
-  box-sizing: border-box;
-}
-
-a { 
-	color: inherit; 
-} 
-
-body {
-  font-family: 'Courier New', monospace;
-  font-size: 17px;
-}
-
-.grid-container {
-  display: grid;
-  grid-template-areas:
-    'facts'
-    'header'
-    'menu'
-    'main'
-    'footer';
-  background-color: white;
-  gap: 10px;  
-}
-
-.header {
-  grid-area: header;
-  background-color: #ffffff;
-  text-align: center;
-  color: #000000;
-}
-
-.header > h1 {
-  font-size: 40px;
-}
-
-.menu {
-  grid-area: menu;
-}
-  
-.menu ul {
-  list-style-type: none;
-  margin: 0;
-  padding: 0;
-}
-
-.menu li {
-  padding: 8px;
-  margin-bottom: 7px;
-  background-color: #000000;
-  color: #ffffff;
-  cursor: pointer;
-}
-
-.menu li:hover {
-  background-color: #ffffff;
-  color: #000000;
-}
-
-/* New class for the clicked/active state of the menu button */
-.menu li.active {
-  background-color: #ffffff;
-  color: #000000;
-  border: 1px solid #000;
-}
-  
-.content {
-  grid-area: main;
-  
-}
-
-.content > h1 {
-  font-size: 30px;
-  margin-bottom: 7px;
-}
-
-.content > p {
-  margin-bottom: 7px;
-}
-
-.tab-content {
-  display: none;
-  animation: fadeEffect 1s; 
-}
-
-@keyframes fadeEffect {
-  from {opacity: 0;}
-  to {opacity: 1;}
-}
- 
-.facts {
-  grid-area: facts;
-  border: 1px solid #0099cc;
-  background-color: beige;
-  padding: 10px;
-}
-
-.facts > h2 {
-  font-size: 20px;
-}
-
-.facts li {
-  margin-bottom: 5px;
-}
-
-
-.footer {
-  grid-area: footer;
-  background-color: #000000;
-  color: #ffffff;
-  text-align: center;
-}
-
-/* --- DESKTOP LAYOUT (Horizontal Menu) --- */
-@media (min-width: 600px) {
-  
-  /* We define a 6-column grid explicitly here */
-  .grid-container {
-    grid-template-columns: repeat(6, 1fr);
+  html, body {
+    height: 100%;
+    margin: 0;
   }
 
-  /* Header: Top Row, Full Width */
-  .header { grid-area: 1 / 1 / 2 / 7; }
-
-  /* Menu: 2nd Row, Full Width */
-  .menu { grid-area: 2 / 1 / 3 / 7; }
-  
-  /* Make the list items horizontal on desktop */
-  .menu ul {
+  body {
     display: flex;
-    justify-content: center; /* Center the buttons */
-  }
-  
-  .menu li {
-    margin-bottom: 0;   /* Remove bottom spacing */
-    margin-right: 10px; /* Add side spacing */
-    padding: 10px 20px; /* Make buttons slightly larger */
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+    background-color: #ffffff;
+    color: #000000;
+    font-family: 'Courier New', monospace;
+    font-size: 17px;
+    text-align: center;
   }
 
-  /* Content: 3rd Row, spans 4 columns (Left) */
-  .content { grid-area: 3 / 1 / 4 / 5; }
-  
-  /* Facts: 3rd Row, spans 2 columns (Right) */
-  .facts { grid-area: 3 / 5 / 4 / 7; }
-  
-  /* Footer: 4th Row, Full Width */
-  .footer { grid-area: 4 / 1 / 5 / 7; }
-}
-
+  p {
+    margin: 0;
+  }
 </style>
 </head>
 <body>
 
-<div class="grid-container">
-
-  <div class="header"><h1>2511</h1><p>IT Support At Home</p></div>
-
-  <div class="menu">
-    <ul>
-      <li class="tab-link active" onclick="openTab(event, 'home')">Home</li>
-      <li class="tab-link" onclick="openTab(event, 'services')">Services</li>
-      <li class="tab-link" onclick="openTab(event, 'rates')">Rates</li>
-      <li class="tab-link" onclick="openTab(event, 'contact')">Contact</li>
-    </ul>
-  </div>
-
-  <div class="content">
-    
-    <div id="home" class="tab-content" style="display:block">
-      <h1>Home</h1>
-		<p>Welcome.</p>
-		<p>My name is Souheil Bahhady</p>
-		<p>I started this service to provide computer related support in the 2511 postal code<sup><i>(and expanding!)</i></sup>.</p>
-		<p>Hence the name: 2511!</p>
-		<p>Rather than calling myself a specialist, i prefer "jack of all trades".</p>
-		<p>Don't hesitate to contact me per <a href="mailto:question@2511.nl?subject=Question" style="text-decoration:none"><u>E-Mail</u></a> or <a href=https://wa.me/31683921657 style="text-decoration:none"><u>WhatsApp</u></a> with your question(s),
-		<br> so we're both comfortable before committing.</p>
-    </div>
-
-    <div id="services" class="tab-content">
-      <h1>Services</h1>
-  <ul>
-    <li>IT Support</li>
-    <li>Small Repairs</li>
-	<li>Tape Conversion</li>
-	<li>Other Computer-Related Consultations:</li>
-	  <ul><a href=https://wa.me/31683921657 style="text-decoration:none">Get in touch!</a></ul>
-  </ul>
-    </div>
-
-    <div id="rates" class="tab-content">
-      <h1>Rates</h1>
-		  <ul>
-    <li>General support — first hour: € 58</li>
-			  <ul>Each started quarter-hour after that: € 15</ul>
-			  <br>
-    <li>Tape conversion: € 12 per hour</li>
-			  <ul>Accepted carriers: VHS, Hi8, MiniDV</ul>
-  </ul>
-		<p>All prices are total prices. 2511 applies the Dutch small-business VAT exemption (KOR, art. 25a Wet OB 1968); no VAT is charged. If the KOR no longer applies, prices include 21% VAT.</p>
-    </div>
-
-    <div id="contact" class="tab-content">
-      <h1>Contact</h1>
-        <ul>
-			<li>Working hours: Saturday from 09:00 to 21:00</li>
-			<br>
-			<li><a href="mailto:question@2511.nl?subject=Question" style="text-decoration:none">E-Mail</a></li>
-			<li><a href=https://wa.me/31683921657 style="text-decoration:none">WhatsApp Business</a></li>
-	  	</ul>
-    </div>
-
-  </div>
-
-  <div class="footer">
-	  <p>KvK: 99524333 · Lage Zand 272, 2511 GS Den Haag · +31 6 83921657 · <a href="mailto:question@2511.nl" style="text-decoration:none">question@2511.nl</a> · <a href="https://www.instagram.com/2511_nl" style="text-decoration:none">Instagram</a></p>
-	  <p><a href="20260222_TnC.txt" style="text-decoration:none">Terms (NL)</a> · <a href="20260222_TnC_EN.txt" style="text-decoration:none">Terms (EN)</a> · <a href="20260215_PS.txt" style="text-decoration:none">Privacy (NL)</a> · <a href="20260215_PS_EN.txt" style="text-decoration:none">Privacy (EN)</a></p>
-	  <p><a href="20260222_Herroepingsformulier.txt" style="text-decoration:none">Withdrawal form (NL)</a> · <a href="20260222_WithdrawalForm_EN.txt" style="text-decoration:none">Withdrawal form (EN)</a></p>
-	  <p>Working hours: Saturday from 09:00 to 21:00</p>
-  </div>
-  
-</div>
-
-
-<script>
-function openTab(evt, tabName) {
-  var i, x, tablinks;
-  
-  // 1. Hide all content divs
-  x = document.getElementsByClassName("tab-content");
-  for (i = 0; i < x.length; i++) {
-    x[i].style.display = "none";  
-  }
-  
-  // 2. Remove "active" class from all menu items (make them black again)
-  tablinks = document.getElementsByClassName("tab-link");
-  for (i = 0; i < tablinks.length; i++) {
-    tablinks[i].className = tablinks[i].className.replace(" active", "");
-  }
-  
-  // 3. Show the current tab, and add "active" class to the button that was clicked
-  document.getElementById(tabName).style.display = "block";
-  evt.currentTarget.className += " active";
-}
-</script>
+<p>2511 will be back next year.</p>
 
 </body>
 </html>
